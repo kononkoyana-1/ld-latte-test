@@ -29,8 +29,11 @@ export function ruError(e: { message?: string; code?: string }): string {
   if (/invalid format|valid email/i.test(m)) return 'Некорректный email.'
   if (/rate limit|too many/i.test(m)) return 'Слишком много попыток. Подождите минуту и повторите.'
   if (/Failed to fetch|NetworkError|Load failed/i.test(m)) return 'Нет связи с сервером. Проверьте интернет и повторите.'
+  if (/Invalid API key|No API key/i.test(m)) return 'Неверный ключ Supabase: проверьте VITE_SUPABASE_ANON_KEY в настройках Vercel и сделайте Redeploy.'
+  if (/requested path is invalid|Invalid path/i.test(m)) return 'Неверный адрес Supabase: VITE_SUPABASE_URL должен иметь вид https://<ref>.supabase.co без пути на конце.'
+  if (/sending confirmation|email_address_not_authorized|not authorized/i.test(m)) return 'Supabase не смог отправить письмо подтверждения. Проверьте настройки почты (SMTP) в Supabase.'
   if (/JWT/i.test(m)) return 'Сессия истекла. Выйдите и войдите снова.'
   if (e.code === '23514' || e.code === '23502') return 'Проверьте поля: все обязательны, категория и статус выбираются из списка.'
   if (e.code === '42501') return 'Нет прав на это действие.'
-  return 'Не удалось выполнить действие. Попробуйте ещё раз.'
+  return 'Не удалось выполнить действие. Попробуйте ещё раз.' + (m ? ` (${m})` : '')
 }

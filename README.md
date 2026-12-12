@@ -14,7 +14,7 @@
 | 2. Instagram | План со схемой | [task2-instagram/plan.md](task2-instagram/plan.md) |
 | 3. Приложение заявок | Код | [task3-requests-app/](task3-requests-app/) |
 | 3. Приложение заявок | Схема БД (Supabase) | [task3-requests-app/supabase/schema.sql](task3-requests-app/supabase/schema.sql) |
-| 3. Приложение заявок | Демо | _TODO: https://..._ |
+| 3. Приложение заявок | Демо | <https://ld-latte-test.vercel.app> |
 | 3. Приложение заявок | Описание | [task3-requests-app/README.md](task3-requests-app/README.md) |
 
 ## Структура репозитория
