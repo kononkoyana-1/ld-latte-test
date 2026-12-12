@@ -13,8 +13,8 @@
 ## Ссылки
 
 - Тестовая таблица: https://docs.google.com/spreadsheets/d/1-xIJNkwNDqDyc96HN1bO5NkwmpoPVJx0gkP0LvE6lx0/edit
-- Видео-демонстрация: _TODO: ссылка на видео_
-- Бот: _TODO: https://t.me/..._
+- Видео-демонстрация: https://youtu.be/QqXYyIOiJ2k
+- Бот: [@sertest_ai_bot](https://t.me/sertest_ai_bot)
 
 ## Файлы
 
