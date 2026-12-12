@@ -7,8 +7,10 @@
 | Задача | Что сдаётся | Ссылка |
 |---|---|---|
 | 1. Telegram-бот | Workflow (JSON) | [task1-telegram-bot/workflow.json](task1-telegram-bot/workflow.json) |
-| 1. Telegram-бот | Бот в Telegram | _TODO: https://t.me/..._ |
+| 1. Telegram-бот | Бот в Telegram | [@sertest_ai_bot](https://t.me/sertest_ai_bot) |
 | 1. Telegram-бот | Описание | [task1-telegram-bot/README.md](task1-telegram-bot/README.md) |
+| 1. Telegram-бот | Тестовая таблица | [Google Sheets](https://docs.google.com/spreadsheets/d/1-xIJNkwNDqDyc96HN1bO5NkwmpoPVJx0gkP0LvE6lx0/edit) |
+| 1. Telegram-бот | Видео-демо | [YouTube](https://youtu.be/QqXYyIOiJ2k) |
 | 2. Instagram | План со схемой | [task2-instagram/plan.md](task2-instagram/plan.md) |
 | 3. Приложение заявок | Код | [task3-requests-app/](task3-requests-app/) |
 | 3. Приложение заявок | Схема БД (Supabase) | [task3-requests-app/supabase/schema.sql](task3-requests-app/supabase/schema.sql) |
