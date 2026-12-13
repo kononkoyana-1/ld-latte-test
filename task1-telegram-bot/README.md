@@ -85,7 +85,7 @@ Telegram Trigger → Google Sheets (Get rows) → Code → HTTP Request (Telegra
 
 ## Использование AI
 
-Схема workflow, код узла Code и чек-лист проверки подготовлены с помощью Claude.
+Схема workflow, код узла Code и чек-лист проверки подготовлены с помощью Claude Code.
 Результат проверен вручную в Telegram по сценариям выше. Первая версия возвращала
 ошибку 404 в узле HTTP Request из-за неверно указанного URL Bot API — исправлено.
 

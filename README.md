@@ -30,7 +30,7 @@ task3-requests-app/       код, supabase/schema.sql, README.md
 
 ## Использование AI
 
-- **Инструменты:** Claude (Anthropic) для задачи 1, Claude Code для задач 2 и 3.
+- **Инструменты:** Claude Code (Anthropic) — во всех трёх задачах.
 - **Что делал AI:** код узла Code в n8n, код приложения и SQL-схема для Supabase, черновик плана подключения Instagram со сверкой по документации Meta, тексты README.
 - **Что делала я:** ставила задачу и требования, настраивала n8n, Google Таблицу, Supabase и Vercel, проверяла результат вручную (бот — по сценариям из задания в Telegram, приложение — в браузере и с телефона).
 - **Проблемы и исправления** описаны в README каждой задачи: [задача 1](task1-telegram-bot/README.md#использование-ai), [задача 3](task3-requests-app/README.md#использование-ai).
