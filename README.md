@@ -17,7 +17,7 @@
 | 3. Приложение заявок | Схема БД (Supabase) | [task3-requests-app/supabase/schema.sql](task3-requests-app/supabase/schema.sql) |
 | 3. Приложение заявок | Демо | <https://ld-latte-test.vercel.app> |
 | 3. Приложение заявок | Описание | [task3-requests-app/README.md](task3-requests-app/README.md) |
-| 3. Приложение заявок | Видео-демо | _TODO: ссылка на видео_ |
+| 3. Приложение заявок | Видео-демо | [YouTube](https://youtu.be/sp8EPX2KD5E) |
 
 ## Структура репозитория
 
