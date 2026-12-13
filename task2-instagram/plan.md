@@ -38,6 +38,10 @@
 
 ## 1. Схема
 
+![Схема реализации](scheme.png)
+
+Та же схема в формате Mermaid (отображается на GitHub):
+
 ```mermaid
 flowchart LR
     subgraph BP["Business Portfolio компании"]
